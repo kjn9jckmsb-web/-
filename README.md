@@ -1,3 +1,57 @@
+# 角色桌宠 · Character Desktop Pet
+
+用角色照片、立绘或草图，在 Codex 里制作一个能在 Windows 桌面运行的桌宠。提供角色的名字和参考图，Codex 会为角色设计立绘、表情、桌面、键盘、鼠标、对话框与设置界面，并交付可运行的 `.exe` 和项目源码。
+
+这个仓库提供 [Codex 技能](character-desktop-pet/SKILL.md) 和 [Windows/WPF 模板](character-desktop-pet/assets/windows-wpf/)，用于创建新角色、调整现有角色或制作可切换角色的合集。
+
+## 产品功能
+
+- **按图设计角色**。对照原图校准头身比例、肩宽、配色和表情。桌子、键鼠与界面沿用角色的配色和饰品元素。
+- **键鼠联动**。桌宠跟随鼠标移动、左右键和 WASD。待机时会自己轻敲键盘。
+- **点按对话**。点按角色会抬头、张嘴并显示文字。桌前模板默认每第 5 次对话显示天气卡和时间。
+- **桌面设置**。右键可以调大小、调键盘音量、静音、开关对话和设置天气城市。合集可在同一程序内切换角色。
+
+## 安装技能
+
+有此仓库访问权限后，在 Codex 中发送以下指令。
+
+```text
+使用 $skill-installer 安装 https://github.com/kjn9jckmsb-web/-/tree/main/character-desktop-pet 中的 character-desktop-pet 技能。
+```
+
+也可以下载或克隆仓库，将完整的 `character-desktop-pet/` 目录复制到 Codex 用户技能目录。默认目录是 `~/.codex/skills/`，使用自定义 `CODEX_HOME` 时复制到 `$CODEX_HOME/skills/`。安装后可在接下来的 Codex 对话中调用。
+
+## 生成桌宠
+
+1. 在 Codex 中打开一个 Windows 工作区，上传一张角色照片或立绘。多张图时可以分别注明哪张用于造型、哪张用于表情。
+2. 输入技能名和角色名。也可以指定想保留的外观细节、台词或交互。
+
+   ```text
+   使用 $character-desktop-pet，参考我附上的角色图制作一个名为「小蓝」的桌宠。
+   保留短发和蓝色蝴蝶结，给她设计珍珠白桌面和深蓝键鼠。
+   请交付可运行的 Windows EXE、预览和源码。
+   ```
+
+3. 打开生成的预览确认造型，再双击生成的 `.exe`。如果要把已有角色装进同一个程序，在请求里写明要合在一起的角色或项目目录。
+
+## 使用桌宠
+
+| 操作 | 效果 |
+| --- | --- |
+| 移动鼠标、点击鼠标或按 WASD | 角色同步操作小鼠标和键盘 |
+| 左键点按角色 | 抚摸角色并显示回应。桌前模板默认每第 5 次显示天气卡 |
+| 按住角色拖动 | 移动桌宠 |
+| 右键角色 | 打开设置。默认大小约 6 厘米见方，可以缩放 |
+| 右键 → 天气城市 | 选择城市后联网获取天气与温度。天气卡可以显示本地时间 |
+| 右键 → 切换角色 | 在已打包进合集的角色之间切换 |
+| 右键 → 关闭桌宠 | 退出程序 |
+
+需要从已有源码重新打包时，在角色项目目录运行 `& './Build.ps1'`。角色合集的构建参数和外观校准见 [Windows 构建指南](character-desktop-pet/references/windows-wpf.md) 和 [视觉与交互验收](character-desktop-pet/references/design-and-qa.md)。
+
+<details>
+<summary>原 README 中的技能说明</summary>
+
+```markdown
 [SKILL.md](https://github.com/user-attachments/files/35850202/SKILL.md)
 ---
 name: character-desktop-pet
@@ -25,3 +79,6 @@ description: 将用户提供的角色照片、立绘或草图做成独立运行�
 - 右键卡片可提供键盘静音、键盘音量、抚摸静音、对话开关、缩放和关闭。开关用方框勾选，滑杆带当前百分比。合集有多位角色时显示「切换角色」，在同一进程中切换，保留桌面位置与各角色的设置。
 
 换角色时，用用户提供的台词或按新角色性格写短句。用户提供录音时可提取短音段，普通点击声和角色配音按实际请求决定。用 [视觉与交互验收](references/design-and-qa.md) 检查构图、动作和正常使用入口。
+```
+
+</details>
