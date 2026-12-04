@@ -1,0 +1,4 @@
+interface:
+  display_name: "角色照片桌宠"
+  short_description: "根据角色照片制作独立桌宠，设计对应的角色、桌面、键鼠与对话界面"
+  default_prompt: "使用 $character-desktop-pet，参考我附上的角色照片，设计这位角色的桌面、键鼠和气泡，并交付可运行的桌宠。"
