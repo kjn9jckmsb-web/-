@@ -1,3 +1,14 @@
+# Codex 角色创作技能
+
+| 项目 | 用途 | 调用方式 |
+| --- | --- | --- |
+| [Blender 角色建模](blender-character/README.md) | 参考图片和公开作品，制作动漫版或精雕版模型，交付可编辑的 `.blend` 和多视角渲染图 | `$blender-character` |
+| [角色桌宠](character-desktop-pet/SKILL.md) | 从照片或立绘制作可交互的 Windows 桌宠，交付应用和源码 | `$character-desktop-pet` |
+
+[查看 Blender 安装与使用说明](blender-character/README.md) · [试跑雪狐示例](examples/snow-fox/) · [查看桌宠技能](character-desktop-pet/SKILL.md)
+
+---
+
 # 角色桌宠 · Character Desktop Pet
 
 用角色照片、立绘或草图，在 Codex 里制作一个能在 Windows 桌面运行的桌宠。提供角色的名字和参考图，Codex 会为角色设计立绘、表情、桌面、键盘、鼠标、对话框与设置界面，并交付可运行的 `.exe` 和项目源码。
